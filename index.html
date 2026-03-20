@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AURUM — A private sanctuary for the discerning. Nothing withheld, everything felt." />
+  <title>AURUM — A Private Sanctuary</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- GSAP + ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ========== PRELOADER ========== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-word">
+      <span class="char">A</span>
+      <span class="char">U</span>
+      <span class="char">R</span>
+      <span class="char">U</span>
+      <span class="char">M</span>
+    </div>
+    <div class="preloader-bar-wrap">
+      <div class="preloader-bar" id="preloaderBar"></div>
+    </div>
+  </div>
+
+  <!-- ========== NAV ========== -->
+  <nav id="nav">
+    <a href="#" class="nav-logo">
+      AURUM
+      <small>A Private Sanctuary</small>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#rooms">Places</a></li>
+      <li><a href="#split-section">Objects</a></li>
+      <li><a href="#map-section">Origin</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="#reserve" class="nav-cta">Reserve</a>
+      <button class="nav-menu">
+        <div class="nav-menu-lines">
+          <span></span><span></span><span style="width:13px"></span>
+        </div>
+        Menu
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+
+    <!-- Aurora living glow -->
+    <div class="aurora" aria-hidden="true">
+      <div class="aurora-orb ao1"></div>
+      <div class="aurora-orb ao2"></div>
+      <div class="aurora-orb ao3"></div>
+      <div class="aurora-orb ao4"></div>
+      <div class="aurora-orb ao5"></div>
+    </div>
+
+    <div class="hero-bg" id="heroBg">
+      <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1920&q=85" alt="AURUM Sanctuary" />
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-darken" id="heroDarken"></div>
+
+    <!-- Floating room cards -->
+    <div class="hero-card hero-card-left" id="cardLeft">
+      <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=500&q=80" alt="The Vault" />
+      <div class="hero-card-label">The Vault</div>
+    </div>
+    <div class="hero-card hero-card-right" id="cardRight">
+      <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&q=80" alt="Luminary" />
+      <div class="hero-card-label">Luminary</div>
+    </div>
+
+    <!-- Main content -->
+    <div class="hero-content">
+      <p class="hero-eyebrow" id="heroEye">A Private Assembly for the Discerning</p>
+      <h1 class="hero-title" id="heroTitle">
+        <span class="hero-title-line"><span class="inner">Nothing</span></span>
+        <span class="hero-title-line"><span class="inner">Withheld.</span></span>
+        <span class="hero-title-line"><span class="inner"><em>Everything</em></span></span>
+        <span class="hero-title-line"><span class="inner">Felt.</span></span>
+      </h1>
+      <p class="hero-sub" id="heroSub">Commitment Precedes Entry</p>
+      <a href="#reserve" class="hero-btn" id="heroBtn">
+        <div class="hero-btn-text"><span>Seek Admission</span></div>
+        <div class="hero-btn-dot"></div>
+      </a>
+    </div>
+
+    <!-- Side labels -->
+    <div class="hero-side hero-side-right" id="heroSideR">
+      <p>Coordinates</p><p>Withheld</p>
+    </div>
+    <div class="hero-side hero-side-left" id="heroSideL">
+      <p>Imagine Possible</p>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero-scroll" id="heroScroll">
+      <div class="hero-scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+
+    <!-- Ticker -->
+    <div class="ticker-wrap">
+      <div class="ticker-track">
+        <span>IMAGINE POSSIBLE</span><span class="sep">✦</span>
+        <span>NOTHING SHOWN FIRST</span><span class="sep">✦</span>
+        <span>A PRIVATE ASSEMBLY</span><span class="sep">✦</span>
+        <span>COMMITMENT PRECEDES ENTRY</span><span class="sep">✦</span>
+        <span>IMAGINE POSSIBLE</span><span class="sep">✦</span>
+        <span>NOTHING SHOWN FIRST</span><span class="sep">✦</span>
+        <span>A PRIVATE ASSEMBLY</span><span class="sep">✦</span>
+        <span>COMMITMENT PRECEDES ENTRY</span><span class="sep">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXPLORE SECTION ========== -->
+  <div class="explore-shadow" id="exploreShadow">
+    <section class="explore" id="explore">
+      <span class="explore-label"><span class="inner">The Spaces</span></span>
+      <h2 class="explore-title">
+        <span class="explore-title-line"><span class="inner">Explore</span></span>
+        <span class="explore-title-line"><span class="inner"><em>Places</em></span></span>
+      </h2>
+      <p class="explore-body">
+        Not Everything is&nbsp;<span class="eb-swap" id="ebSwap"><span class="eb-word eb-w1">Visible</span><span class="eb-word eb-w2">Yours.</span></span>
+      </p>
+    </section>
+  </div>
+
+  <!-- ========== ROOMS — SCROLL DRIVEN ========== -->
+  <section class="rooms-scroll" id="roomsScroll">
+    <div class="rooms-sticky" id="roomsSticky">
+
+      <!-- Background layers -->
+      <div class="rs-bg" id="rsBg">
+        <div class="rs-bg-item active" style="background-image:url('https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1920&q=85')"></div>
+        <div class="rs-bg-item" style="background-image:url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1920&q=85')"></div>
+        <div class="rs-bg-item" style="background-image:url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1920&q=85')"></div>
+        <div class="rs-bg-item" style="background-image:url('https://images.unsplash.com/photo-1594563703937-fdc640497dcd?w=1920&q=85')"></div>
+        <div class="rs-bg-item" style="background-image:url('https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=1920&q=85')"></div>
+      </div>
+
+      <!-- Ghost number -->
+      <div class="rs-num-bg" id="rsNumBg">01</div>
+
+      <!-- Shade -->
+      <div class="rs-shade"></div>
+
+      <!-- Info bottom-left -->
+      <div class="rs-info">
+        <p class="rs-counter"><em id="rsCurNum">1</em> / <span id="rsTotNum">5</span></p>
+        <h2 class="rs-name"><span class="inner" id="rsName">The Vault</span></h2>
+        <p class="rs-detail" id="rsDetail">240 m² · Arctic Collection</p>
+      </div>
+
+      <!-- Scroll hint right -->
+      <div class="rs-hint">
+        <div class="rs-hint-line"></div>
+        <span>Scroll</span>
+      </div>
+
+      <!-- Progress bar -->
+      <div class="rs-progress">
+        <div class="rs-progress-fill" id="rsProgressFill"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== MAP SECTION ========== -->
+  <section class="map-section" id="map-section">
+    <div class="map-section-bg">
+      <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=1920&q=60" alt="" />
+    </div>
+    <div class="map-content">
+      <p class="map-count"><span class="inner">There are <strong>7</strong> in operation at the moment, each</span></p>
+      <h2 class="map-title">
+        You Won't<br />
+        Find Them<br />
+        <em>on a Map</em>
+      </h2>
+      <p class="map-body">Each sanctuary exists beyond public knowledge. Location is revealed only upon commitment — to those who qualify.</p>
+      <a href="#reserve" class="map-link">Begin Your Inquiry <span>→</span></a>
+    </div>
+  </section>
+
+  <!-- ========== HORIZONTAL SPLIT ========== -->
+  <section class="split-section" id="split-section">
+    <div class="split-row">
+      <span class="split-word split-word-a" id="splitA">Origin</span>
+      <span class="split-word split-word-b" id="splitB">Objects</span>
+    </div>
+    <div class="split-images">
+      <div class="split-img" id="si1">
+        <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=600&q=80" alt="Crafted detail" />
+      </div>
+      <div class="split-img" id="si2">
+        <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=600&q=80" alt="Interior art" />
+      </div>
+      <div class="split-img" id="si3">
+        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&q=80" alt="Design object" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MARQUEE ========== -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <div class="marquee-item">
+        <span>Private Sanctuary</span><div class="marquee-dot"></div>
+        <span>Curated for Few</span><div class="marquee-dot"></div>
+        <span>Commitment Precedes Entry</span><div class="marquee-dot"></div>
+        <span>Nothing Withheld</span><div class="marquee-dot"></div>
+      </div>
+      <div class="marquee-item">
+        <span>Private Sanctuary</span><div class="marquee-dot"></div>
+        <span>Curated for Few</span><div class="marquee-dot"></div>
+        <span>Commitment Precedes Entry</span><div class="marquee-dot"></div>
+        <span>Nothing Withheld</span><div class="marquee-dot"></div>
+      </div>
+      <div class="marquee-item">
+        <span>Private Sanctuary</span><div class="marquee-dot"></div>
+        <span>Curated for Few</span><div class="marquee-dot"></div>
+        <span>Commitment Precedes Entry</span><div class="marquee-dot"></div>
+        <span>Nothing Withheld</span><div class="marquee-dot"></div>
+      </div>
+      <div class="marquee-item">
+        <span>Private Sanctuary</span><div class="marquee-dot"></div>
+        <span>Curated for Few</span><div class="marquee-dot"></div>
+        <span>Commitment Precedes Entry</span><div class="marquee-dot"></div>
+        <span>Nothing Withheld</span><div class="marquee-dot"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== AMENITIES ========== -->
+  <section class="amenities" id="amenities">
+    <div class="amenities-head">
+      <h2 class="amenities-title">The <em>Experience</em><br />Within</h2>
+      <p class="amenities-desc">Each detail considered, each material chosen with intention. Luxury here is not displayed — it is felt in every moment of your stay.</p>
+    </div>
+    <div class="amenities-grid">
+      <div class="amenity">
+        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&q=80" alt="Spa" />
+        <div class="amenity-shade"></div>
+        <div class="amenity-info">
+          <span class="amenity-num">01</span>
+          <p class="amenity-name">The Spa</p>
+        </div>
+      </div>
+      <div class="amenity">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Dining" />
+        <div class="amenity-shade"></div>
+        <div class="amenity-info">
+          <span class="amenity-num">02</span>
+          <p class="amenity-name">Private Dining</p>
+        </div>
+      </div>
+      <div class="amenity">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=800&q=80" alt="Library" />
+        <div class="amenity-shade"></div>
+        <div class="amenity-info">
+          <span class="amenity-num">03</span>
+          <p class="amenity-name">The Library</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA ========== -->
+  <section class="cta" id="reserve">
+    <div class="cta-bg">
+      <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1920&q=70" alt="" />
+    </div>
+    <div class="cta-inner">
+      <span class="cta-label"><span class="inner">Begin Your Journey</span></span>
+      <h2 class="cta-title">
+        <span class="cta-title-line"><span class="inner">Reserve</span></span>
+        <span class="cta-title-line"><span class="inner">Your <em>Stay</em></span></span>
+      </h2>
+      <div class="cta-form">
+        <input type="email" class="cta-input" placeholder="Your email address" />
+        <button class="cta-submit">Request Access</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-logo">AURUM</span>
+      <ul class="footer-links">
+        <li><a href="#">Privacy</a></li>
+        <li><a href="#">Terms</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <p class="footer-copy">© 2025 Aurum Sanctuaries. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>
